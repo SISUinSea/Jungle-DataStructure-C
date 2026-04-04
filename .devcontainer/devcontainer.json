@@ -1,3 +1,20 @@
+// {
+//   "name": "data-structures-clion",
+//   "build": {
+//     "dockerfile": "Dockerfile",
+//     "context": ".."
+//   },
+//   "remoteUser": "jungle",
+//   "containerUser": "jungle",
+//   "updateRemoteUserUID": true,
+//   "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}",
+//   "customizations": {
+//     "jetbrains": {
+//       "backend": "CLion"
+//     }
+//   }
+// }
+
 {
     "name": "C Development Container",
     "dockerFile": "Dockerfile",
