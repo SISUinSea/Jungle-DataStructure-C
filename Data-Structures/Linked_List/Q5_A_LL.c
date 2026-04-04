@@ -81,14 +81,14 @@ int main()
 			printf("Back linked list: ");
 			printList(&resultBackList);
 			printf("\n");
-			removeAllItems(&ll);
-			// removeAllItems(&resultFrontList);
-			// removeAllItems(&resultBackList);
+			// removeAllItems(&ll);
+			removeAllItems(&resultFrontList);
+			removeAllItems(&resultBackList);
 			break;
 		case 0:
-			removeAllItems(&ll);
-			// removeAllItems(&resultFrontList);
-			// removeAllItems(&resultBackList);
+			// removeAllItems(&ll);
+			removeAllItems(&resultFrontList);
+			removeAllItems(&resultBackList);
 			break;
 		default:
 			printf("Choice unknown;\n");
@@ -103,6 +103,13 @@ int main()
 
 void frontBackSplitLinkedList(LinkedList *ll, LinkedList *resultFrontList, LinkedList *resultBackList)
 {
+	if (ll->size == 0 || ll->head == NULL) {
+		resultFrontList->size = 0;
+		resultFrontList->head = NULL;
+		resultBackList->size = 0;
+		resultBackList->head = NULL;
+		return;
+	}
 	int ll1_size = (int) ((ll->size / (double)2) + 0.5);
 	int ll2_size = (int) (ll->size / 2);
 
