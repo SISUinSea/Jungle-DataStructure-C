@@ -1,0 +1,5 @@
+The resulting linked list is: 10
+The resulting linked list is: 5 10
+The resulting linked list is: 5 7 10
+The value 7 was added at index 1
+The resulting sorted linked list is: 5 7 10
