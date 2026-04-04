@@ -102,7 +102,7 @@ VSCode가 컨테이너에 어떻게 붙는지와 관련된 층이다.
 - 어떤 확장을 자동 설치하는지
 - 어떤 기본 설정을 적용하는지
 
-이 층은 주로 [.devcontainer/devcontainer.json](../../.devcontainer/devcontainer.json)과 연결된다.
+이 층은 주로 [.devcontainer/devcontainer.json](../../.devcontainer/devcontainer_for_vsc.json)과 연결된다.
 
 ### 4. 빌드/디버깅 설정 층
 
@@ -218,7 +218,7 @@ J -- "아니오" --> L["정상 동작"]
 
 ### 2. `devcontainer.json`을 먼저 봐야 할 때
 
-파일: [.devcontainer/devcontainer.json](../../.devcontainer/devcontainer.json)
+파일: [.devcontainer/devcontainer.json](../../.devcontainer/devcontainer_for_vsc.json)
 
 이 파일을 먼저 봐야 하는 대표 상황:
 
@@ -335,7 +335,7 @@ gdb --version
 
 ### 경우에 따라 다시 열기나 재연결이 필요한 경우
 
-- [.devcontainer/devcontainer.json](../../.devcontainer/devcontainer.json)을 수정했다.
+- [.devcontainer/devcontainer.json](../../.devcontainer/devcontainer_for_vsc.json)을 수정했다.
 - VSCode 연결 방식, 사용자, 확장, 설정을 바꿨다.
 
 이 경우는 변경 내용에 따라 `Reopen in Container`만으로 충분할 때도 있고, 재빌드가 필요한 경우도 있다. 중요한 것은 **이 파일은 VSCode 연결 방식과 관련이 깊다**는 점이다.

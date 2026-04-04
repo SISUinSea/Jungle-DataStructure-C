@@ -110,7 +110,7 @@
 
 - [README.md](../../README.md)
 - [.devcontainer/Dockerfile](../../.devcontainer/Dockerfile)
-- [.devcontainer/devcontainer.json](../../.devcontainer/devcontainer.json)
+- [.devcontainer/devcontainer.json](../../.devcontainer/devcontainer_for_vsc.json)
 - [.vscode/tasks.json](../../.vscode/tasks.json)
 - [.vscode/launch.json](../../.vscode/launch.json)
 
@@ -344,7 +344,7 @@ Container --> GDB
 
 대상 파일:
 
-- [.devcontainer/devcontainer.json](../../.devcontainer/devcontainer.json)
+- [.devcontainer/devcontainer.json](../../.devcontainer/devcontainer_for_vsc.json)
 
 이 파일은 **VSCode가 컨테이너를 어떤 개발 환경으로 인식하고 연결할지**를 정의한다.
 

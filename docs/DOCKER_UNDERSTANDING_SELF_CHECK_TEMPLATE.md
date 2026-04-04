@@ -372,7 +372,7 @@
 
 </details>
 
-### 질문 17. [devcontainer.json](../.devcontainer/devcontainer.json)은 VSCode에게 무엇을 알려 주는가?
+### 질문 17. [devcontainer.json](../.devcontainer/devcontainer_for_vsc.json)은 VSCode에게 무엇을 알려 주는가?
 
 한 줄 답:
 

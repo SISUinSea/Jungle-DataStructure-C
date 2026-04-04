@@ -119,7 +119,7 @@ Tools --> Result["C 코드 빌드/디버깅"]
 
 - [README.md](../../README.md): 전체 사용 흐름 설명
 - [.devcontainer/Dockerfile](../../.devcontainer/Dockerfile): C 개발 환경 재료 정의
-- [.devcontainer/devcontainer.json](../../.devcontainer/devcontainer.json): VSCode가 컨테이너에 어떻게 붙을지 정의
+- [.devcontainer/devcontainer.json](../../.devcontainer/devcontainer_for_vsc.json): VSCode가 컨테이너에 어떻게 붙을지 정의
 - [.vscode/tasks.json](../../.vscode/tasks.json): gcc 빌드 방식 정의
 - [.vscode/launch.json](../../.vscode/launch.json): F5 디버깅 방식 정의
 

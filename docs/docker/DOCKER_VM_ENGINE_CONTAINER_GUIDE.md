@@ -21,7 +21,7 @@
 
 - [README.md](../../README.md)는 Docker Engine, Image, Container를 아주 짧게 소개한다.
 - [.devcontainer/Dockerfile](../../.devcontainer/Dockerfile)은 `ubuntu:latest`에서 시작해서 `gcc`, `gdb`, `make`, `cmake`, `valgrind` 등을 설치한다.
-- [.devcontainer/devcontainer.json](../../.devcontainer/devcontainer.json)은 VSCode가 `jungle` 사용자로 컨테이너에 붙게 만든다.
+- [.devcontainer/devcontainer.json](../../.devcontainer/devcontainer_for_vsc.json)은 VSCode가 `jungle` 사용자로 컨테이너에 붙게 만든다.
 - [.vscode/tasks.json](../../.vscode/tasks.json)과 [.vscode/launch.json](../../.vscode/launch.json)은 컨테이너 안의 `/usr/bin/gcc`, `gdb`를 쓰도록 맞춰져 있다.
 
 즉, 이 프로젝트는 단순히 C 파일만 주는 것이 아니라, **Ubuntu 사용자 공간 + gcc/gdb + VSCode 연결 방식**까지 미리 준비해 둔 것이다.
@@ -353,7 +353,7 @@ DevContainer는 컨테이너 기술 그 자체가 아니다. 이 프로젝트에
 
 즉, Docker가 "작업실 자체"를 만든다면, DevContainer는 **VSCode가 그 작업실을 자기 개발실처럼 쓰게 만드는 연결 규칙**이다.
 
-이 저장소의 [.devcontainer/devcontainer.json](../../.devcontainer/devcontainer.json) 기준으로 보면:
+이 저장소의 [.devcontainer/devcontainer.json](../../.devcontainer/devcontainer_for_vsc.json) 기준으로 보면:
 
 - `"dockerFile": "Dockerfile"`: 어떤 환경 설계도를 쓸지 지정
 - `"remoteUser": "jungle"`: VSCode가 누구로 접속할지 지정

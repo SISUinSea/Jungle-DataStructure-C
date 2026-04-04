@@ -45,7 +45,7 @@
 
 1. Docker가 통일하는 것은 **코드 자체가 아니라 코드가 실행되는 개발환경**이라고 분명히 말한다.
 2. 그 개발환경 안에는 운영체제의 사용자 공간, 컴파일러, 디버거, 패키지/라이브러리, 셸/사용자/작업 디렉터리 같은 요소가 포함될 수 있음을 설명한다.
-3. 이 저장소 기준으로는 [.devcontainer/Dockerfile](../../.devcontainer/Dockerfile)의 툴체인과 [.devcontainer/devcontainer.json](../../.devcontainer/devcontainer.json)의 VSCode 연결 설정까지 같이 보면 더 정확하다.
+3. 이 저장소 기준으로는 [.devcontainer/Dockerfile](../../.devcontainer/Dockerfile)의 툴체인과 [.devcontainer/devcontainer.json](../../.devcontainer/devcontainer_for_vsc.json)의 VSCode 연결 설정까지 같이 보면 더 정확하다.
 4. `Ubuntu 운영체제를 통째로 준다`고 쓰기보다, **Ubuntu 기반 사용자 공간을 가진 컨테이너 환경**이라고 표현하면 더 정확하다.
 
 ---
@@ -118,7 +118,7 @@
 - `개발환경`이라는 말이 너무 넓어서, **무엇이 포함되고 무엇이 포함되지 않는지**를 더 분명히 해 줘야 한다.
   - 포함: 사용자 공간, 컴파일러/디버거, 패키지, 셸 환경, 사용자 계정, 작업 환경
   - 포함되지 않음: 코드 자체의 정답 여부
-- 이 저장소 기준으로는 `Dockerfile`만이 아니라, [devcontainer.json](../../.devcontainer/devcontainer.json)의 아래 요소도 사실상 환경 통일의 일부다.
+- 이 저장소 기준으로는 `Dockerfile`만이 아니라, [devcontainer.json](../../.devcontainer/devcontainer_for_vsc.json)의 아래 요소도 사실상 환경 통일의 일부다.
   - `remoteUser`
   - C/C++ 확장 설치
   - `C_Cpp.default.compilerPath`
@@ -217,7 +217,7 @@
 2. `Image`는 실행 환경 설계도 또는 템플릿이라고 설명한다.
 3. `Container`는 이미지로부터 만들어진 실행 중인 인스턴스라고 설명한다.
 4. `DevContainer`는 VSCode가 Docker 컨테이너를 개발 환경처럼 쓰게 하는 설정/방식이라고 설명한다.
-5. 이 저장소 기준으로는 [.devcontainer/Dockerfile](../../.devcontainer/Dockerfile), [.devcontainer/devcontainer.json](../../.devcontainer/devcontainer.json)과 연결해 말하면 더 좋다.
+5. 이 저장소 기준으로는 [.devcontainer/Dockerfile](../../.devcontainer/Dockerfile), [.devcontainer/devcontainer.json](../../.devcontainer/devcontainer_for_vsc.json)과 연결해 말하면 더 좋다.
 
 ### 질문 4의 정답 기준
 
@@ -246,7 +246,7 @@
 - `Docker Engine`을 단순 파일이 아니라, 명세를 실제 환경으로 만들어 내는 실행 주체로 본 점은 방향이 좋다.
 - `Container`를 `Image`로부터 만들어지는 인스턴스라고 본 점은 핵심을 잘 짚었다.
 - `DevContainer`를 VSCode와 컨테이너 개발 환경을 연결하는 설정으로 이해한 점도 좋다.
-- [devcontainer.json](../../.devcontainer/devcontainer.json)의 `dockerFile`, `remoteUser`, 확장 설치까지 연결한 프로젝트 예시는 매우 좋다.
+- [devcontainer.json](../../.devcontainer/devcontainer_for_vsc.json)의 `dockerFile`, `remoteUser`, 확장 설치까지 연결한 프로젝트 예시는 매우 좋다.
 
 #### 아쉬운 점
 

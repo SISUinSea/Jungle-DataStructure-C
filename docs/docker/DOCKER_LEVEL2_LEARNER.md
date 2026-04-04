@@ -139,7 +139,7 @@ Launch -->|"preLaunchTask"| Tasks
 
 ### 2. `devcontainer.json`
 
-파일: [.devcontainer/devcontainer.json](../../.devcontainer/devcontainer.json)
+파일: [.devcontainer/devcontainer.json](../../.devcontainer/devcontainer_for_vsc.json)
 
 이 파일은 **VSCode가 그 컨테이너를 어떻게 개발 환경처럼 사용할지**를 정한다.
 
