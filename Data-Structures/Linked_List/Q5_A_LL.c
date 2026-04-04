@@ -39,6 +39,7 @@ int removeNode(LinkedList *ll, int index);
 int main()
 {
 	int c, i;
+	c = 3;
 	LinkedList ll;
 	LinkedList resultFrontList, resultBackList;
 
@@ -81,13 +82,13 @@ int main()
 			printList(&resultBackList);
 			printf("\n");
 			removeAllItems(&ll);
-			removeAllItems(&resultFrontList);
-			removeAllItems(&resultBackList);
+			// removeAllItems(&resultFrontList);
+			// removeAllItems(&resultBackList);
 			break;
 		case 0:
 			removeAllItems(&ll);
-			removeAllItems(&resultFrontList);
-			removeAllItems(&resultBackList);
+			// removeAllItems(&resultFrontList);
+			// removeAllItems(&resultBackList);
 			break;
 		default:
 			printf("Choice unknown;\n");
@@ -102,7 +103,17 @@ int main()
 
 void frontBackSplitLinkedList(LinkedList *ll, LinkedList *resultFrontList, LinkedList *resultBackList)
 {
-	/* add your code here */
+	int ll1_size = (int) ((ll->size / (double)2) + 0.5);
+	int ll2_size = (int) (ll->size / 2);
+
+	resultFrontList->size = ll1_size;
+	resultBackList->size = ll2_size;
+
+	resultFrontList->head = ll->head;
+	// unlink ll1's tail and ll2's head
+	ListNode* ll1_tail = findNode(ll, ll1_size - 1);
+	resultBackList->head = ll1_tail->next;
+	ll1_tail->next = NULL;
 }
 
 ///////////////////////////////////////////////////////////////////////////////////
