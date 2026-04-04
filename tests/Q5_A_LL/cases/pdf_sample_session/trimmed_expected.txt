@@ -1,0 +1,3 @@
+The resulting linked lists after splitting the given linked list are:
+Front linked list: 2 3 5
+Back linked list: 6 7
