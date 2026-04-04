@@ -84,9 +84,53 @@ int main()
 
 //////////////////////////////////////////////////////////////////////////////////
 
+// 주어진 헬퍼 메소드들을 사용해서 문제를 좀 더 쉽게 풀 수 있었는데, ... 명세를 안 읽고 구현해서 어렵게(하지만 최적화된 방법으로) 설계했음.
 void moveOddItemsToBack(LinkedList *ll)
 {
-	/* add your code here */
+	// last를 찾아야 함.
+	// 홀수만 있거나 짝수만 있는 경우는 걸러낼 수 있음.
+	int lastIndex = 0;
+	int oddCount = 0;
+	ListNode* cur = ll->head;
+	ListNode* last = cur;
+	while(cur != NULL) {
+		last = cur; // TODO. 최적화 가능한데? while 바깥에서 한 번으로 결정할 수 있다.
+		lastIndex ++;
+		if (cur->item % 2 == 0) {
+			oddCount ++;
+		}
+		cur = cur->next;
+	}
+	if (oddCount == 0 || oddCount == lastIndex) {
+		// 짝수만 있거나, 홀수만 있다면 그대로 반환
+		return;
+	}
+	cur = ll->head;
+	// ll->head->item이 짝수일 때까지 앞으로 넘김
+	while (cur->item % 2 == 1) {
+		last->next = cur;
+		last = last->next;
+		cur = cur->next;
+		ll->head = cur;
+		last->next = NULL;
+	}
+
+	cur = ll->head;
+	// 이제 ll->head->item 은 홀수임이 보장됨.
+	while (cur->next != NULL && last != NULL) {
+		if (cur->next->item % 2 == 1) {
+			last->next = cur->next;
+			last = last->next;
+			if (last != NULL) {
+				cur->next = last->next;
+				cur = cur->next;
+				last->next = NULL;
+			}
+		} else {
+			cur = cur->next;
+		}
+	}
+
 }
 
 ///////////////////////////////////////////////////////////////////////////////////
