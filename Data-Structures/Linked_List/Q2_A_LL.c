@@ -111,6 +111,9 @@ void alternateMergeLinkedList(LinkedList *ll1, LinkedList *ll2)
 	cur2 = ll2->head;
     // 설계한 의사코드를 구현한다.
 	while (cur1 != NULL && cur2 != NULL) {
+		// feedback -> 
+		ll1->size ++;
+		ll2->size --;
 		// 1. cur2 = cur2.next
 		cur2 = cur2->next;
 		// 2. ll2.head.next = cur1.next
