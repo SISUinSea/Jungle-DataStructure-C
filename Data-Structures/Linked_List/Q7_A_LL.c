@@ -87,7 +87,20 @@ int main()
 
 void RecursiveReverse(ListNode **ptrHead)
 {
-	/* add your code here */
+	// cur, next 설정
+	ListNode* cur = *ptrHead;
+	ListNode* next = (**ptrHead).next; // TODO. (*ptrHead)->next 이건 왜 아니지??? 왜 이렇게 써야 함??? **ptrHead.next, *ptrHead.next 이런거는 왜 안 되는지 알아보자. 지금은 bruteforce로 맞아보이는 걸 찾음.
+	if (next == NULL) {
+		return;
+	}
+	// ll.head = next(if not NULL)
+	ptrHead = next; // TODO. ptrHead = next; 왜 틀림??
+	// RR(&(ll.head)) if not NULL
+	RecursiveReverse(ptrHead);
+	// link (next.next, cur) if not NULL
+	next->next = cur;
+	// cur.next = NULL
+	cur->next = NULL;
 }
 
 //////////////////////////////////////////////////////////////////////////////////
