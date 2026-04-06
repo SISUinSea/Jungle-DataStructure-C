@@ -90,7 +90,31 @@ int main()
 
 int insertSortedLL(LinkedList *ll, int item)
 {
-	/* add your code here */
+	// 인자로 받은 item보다 큰 수들 중 가장 작은 값의 index를 찾는다.
+	int index = 0;
+	ListNode* cur = ll->head; // TODO. ll자체가 null이 아님을 어떻게 보장할 수 있는가?
+
+	while (cur != NULL)
+	{
+		if (cur->item == item) 
+		{
+			return -1;
+		}
+		if (cur->item > item) 
+		{
+			break;
+		}
+		index ++;
+		cur = cur->next;
+	}
+	
+	// 해당 index에 값을 삽입한다. (삽입할 때 insertNode 메소드를 사용한다.)
+	if (insertNode(ll, index, item) == -1) {
+		return -1;
+	}
+
+	return index;
+
 }
 
 ///////////////////////////////////////////////////////////////////////////////////
@@ -158,11 +182,11 @@ int insertNode(LinkedList *ll, int index, int value){
 		return -1;
 
 	// If empty list or inserting first node, need to update head pointer
-	if (ll->head == NULL || index == 0){
+	if (ll->head == NULL || index == 0){ // 왜 or을 쓴거지??? 둘의 상태가 다른 경우도 있는건가? 둘(head == NULL 이면 index == 0 이어야 하는거 아닌가?)
 		cur = ll->head;
 		ll->head = malloc(sizeof(ListNode));
 		ll->head->item = value;
-		ll->head->next = cur;
+		ll->head->next = cur; // NULL로 설정되어 있는 것을 NULL(cur)로 재설정. 하지만 cur이 뭔지 명확한 의도를 기록?
 		ll->size++;
 		return 0;
 	}
@@ -181,6 +205,10 @@ int insertNode(LinkedList *ll, int index, int value){
 
 	return -1;
 }
+
+// 왜 findNode, insertNode가 주어진거지?? 이러면... 시간 복잡도가 O(n)에서 2배가 걸리는거 아님????(몇 번째 node에 넣을지 찾으면서 O(n), 실제로 넣으면서 O(n)...)
+// insertNode 없이 그냥 하면 안 되는건가?
+// 일단 주어진 메소드들을 쓰자...
 
 
 int removeNode(LinkedList *ll, int index){

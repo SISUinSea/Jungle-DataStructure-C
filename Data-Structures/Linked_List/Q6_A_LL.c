@@ -38,7 +38,7 @@ int removeNode(LinkedList *ll, int index);
 
 //////////////////////////// main() //////////////////////////////////////////////
 
-int main()
+int main(void)
 {
 	int c, i, j;
 	c = 1;
@@ -68,7 +68,7 @@ int main()
 			printList(&ll);
 			break;
 		case 2:
-			moveMaxToFront(&(ll.head));  // You need to code this function
+			moveMaxToFront(&(ll.head));  // TODO. 왜 ll이 아니라 ll.head를 넘겨줬지??? ll이 없으니까 removeNode, findNode 같은거 못 써...
 			printf("The resulting linked list after moving largest stored value to the front of the list is: ");
 			printList(&ll);
 			removeAllItems(&ll);
@@ -88,7 +88,41 @@ int main()
 
 int moveMaxToFront(ListNode **ptrHead)
 {
-    /* add your code here */
+	// ptrHead는 ll.head의 주소.
+	ListNode* cur = *ptrHead;
+	ListNode* prev = NULL;
+	ListNode* maxPrev = NULL;
+
+	int maxIndex = 0;
+	ListNode* maxNode = *ptrHead;
+	int index = 0;
+	while (cur != NULL) {
+		
+		if (cur->item > maxNode->item) {
+			maxIndex = index;
+			maxNode = cur;
+			maxPrev = prev;
+		}
+
+		if (cur->next != NULL) {
+			prev = cur;
+		}
+		
+		index ++;
+		cur = cur->next;
+
+		
+	}
+	
+	if (maxIndex == 0) {
+		return 0;
+	}
+
+	maxPrev->next = maxNode->next;
+	maxNode->next = *ptrHead;
+	*ptrHead = maxNode;
+    
+	return maxIndex;
 }
 
 //////////////////////////////////////////////////////////////////////////////////

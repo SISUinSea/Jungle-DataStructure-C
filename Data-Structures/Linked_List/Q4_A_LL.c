@@ -86,7 +86,18 @@ int main()
 
 void moveEvenItemsToBack(LinkedList *ll)
 {
-	/* add your code here */
+	int index = 0;
+	for (int i = 0; i < ll->size; i++) {
+		ListNode* cur = findNode(ll, index);
+		if (cur->item % 2 == 0) {
+			// even인 경우, 맨 뒤로 보냄.
+			insertNode(ll, ll->size, cur->item);
+			removeNode(ll, index);
+		}
+		else {
+			index ++;
+		}
+	}
 }
 
 ///////////////////////////////////////////////////////////////////////////////////

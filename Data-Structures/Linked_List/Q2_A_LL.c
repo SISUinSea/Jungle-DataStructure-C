@@ -2,7 +2,10 @@
 
 /* CE1007/CZ1007 Data Structures
 Lab Test: Section A - Linked List Questions
-Purpose: Implementing the required functions for Question 2 */
+Purpose: Implementing the required functions for Question 2 
+2026.04.04 
+	13:37 ~ 
+*/
 
 //////////////////////////////////////////////////////////////////////////////////
 
@@ -23,7 +26,7 @@ typedef struct _linkedlist
 	ListNode *head;
 } LinkedList;			// You should not change the definition of LinkedList
 
-
+ 
 //////////////////////// function prototypes /////////////////////////////////////
 
 // You should not change the prototype of this function
@@ -103,7 +106,25 @@ int main()
 
 void alternateMergeLinkedList(LinkedList *ll1, LinkedList *ll2)
 {
-    /* add your code here */
+	ListNode *cur1, *cur2;
+	cur1 = ll1->head;
+	cur2 = ll2->head;
+    // 설계한 의사코드를 구현한다.
+	while (cur1 != NULL && cur2 != NULL) {
+		// feedback -> 
+		ll1->size ++;
+		ll2->size --;
+		// 1. cur2 = cur2.next
+		cur2 = cur2->next;
+		// 2. ll2.head.next = cur1.next
+		ll2->head->next = cur1->next;
+		// 3. cur1.next = ll2.head
+		cur1->next = ll2->head;
+		// 4. cur1 = ll2.head.next
+		cur1 = ll2->head->next;
+		// 5. ll2.head = cur2
+		ll2->head = cur2;
+	}
 }
 
 ///////////////////////////////////////////////////////////////////////////////////
