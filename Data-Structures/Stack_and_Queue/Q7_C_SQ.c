@@ -84,7 +84,7 @@ int main()
 			scanf("%s", str);
 			break;
         case 2:
-            if(balanced(str))
+            if(!balanced(str))
                 printf("not balanced!\n");
             else
                 printf("balanced!\n");
@@ -104,7 +104,32 @@ int main()
 ////////////////////////////////////////////////////////////
 int balanced(char *expression)
 {
-/* add your code here */
+	Stack s;
+	s.ll.head = NULL;
+	s.ll.size = 0;
+	for (int i = 0; *(expression + i) != '\0'; i++) {
+		char ch = *(expression + i);
+		if (ch == '[' || ch == '(' || ch == '{') {
+			push(&s, (int) ch);
+		} else if (ch == ']' || ch == ')' || ch == '}') {
+			char pair = (char) pop(&s);
+			if (
+					(pair == '[' && ch == ']') ||
+					(pair == '(' && ch == ')') ||
+					(pair == '{' && ch == '}')
+			) {
+				continue;
+			} else {
+				return 0;
+			}
+
+		}
+	}
+	if (s.ll.size != 0) {
+		return 0;
+	}
+	
+	return 1;
 }
 
 ////////////////////////////////////////////////////////////

@@ -113,7 +113,13 @@ int main()
 
 void createStackFromLinkedList(LinkedList *ll, Stack *s)
 {
-    /* add your code here */
+	removeAllItemsFromStack(&s); // TODO.  여기서 &s를 전달한다는게 뭐지...?
+    ListNode * cur = ll->head;
+	while (cur != NULL) {
+		push(s, cur->item);
+
+		cur = cur->next;
+	}
 }
 
 void removeEvenValues(Stack *s)

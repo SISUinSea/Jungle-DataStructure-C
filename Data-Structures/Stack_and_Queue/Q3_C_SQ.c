@@ -103,7 +103,31 @@ int main()
 
 int isStackPairwiseConsecutive(Stack *s)
 {
-  /* add your code here */
+	int NO = 0;
+	int YES = 1;
+	if (s->ll.size % 2 == 1) {
+	return NO;
+	}
+	while (isEmptyStack(s) == 0)
+	{
+	int a = pop(s);
+	if (a == INT_MIN) {
+		return NO;
+	}
+	int b = pop(s);
+	if (b == INT_MIN) {
+		return NO;
+	}
+
+	int diff = a - b;
+	if (diff == -1 || diff == 1) {
+		continue;
+	}
+
+	return NO;
+	}
+	return YES;
+  
 }
 
 //////////////////////////////////////////////////////////////////////////////////

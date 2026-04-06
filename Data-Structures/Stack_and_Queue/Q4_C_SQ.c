@@ -112,7 +112,19 @@ int main()
 
 void reverse(Queue *q)
 {
-/* add your code here */
+	Stack s;
+
+	while (!isEmptyQueue(q)) {
+		// queue의 모든 값을 stack에 넣기
+		int item = dequeue(q);
+		push(&s, item);
+	}
+	
+	// stack의 모든 값을 queue에 넣기...
+	while (!isEmptyStack(&s)) {
+		int item = pop(&s);
+		enqueue(q, item);
+	}
 }
 
 ///////////////////////////////////////////////////////////////////////////////////////////////////

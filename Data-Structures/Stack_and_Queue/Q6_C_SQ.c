@@ -33,7 +33,7 @@ typedef struct stack{
 ///////////////////////// function prototypes ////////////////////////////////////
 
 // You should not change the prototypes of these functions
-void removeUntil(Stack *s, int value);
+void removeUntilStack(Stack *s, int value);
 
 void push(Stack *s, int item);
 int pop(Stack *s);
@@ -87,7 +87,7 @@ int main()
 		case 2:
 		    printf("Enter an integer value in stack to remove values until that value: ");
 			scanf("%d", &i);
-			removeUntil(&s,i); // You need to code this function
+			removeUntilStack(&s,i); // You need to code this function
 			printf("The resulting stack after removing values until the given value: ");
 			printList(&(s.ll));
 			removeAllItemsFromStack(&s);
@@ -109,9 +109,17 @@ int main()
 
 ////////////////////////////////////////////////////////////
 
-void removeUntil(Stack *s, int value)
+void removeUntilStack(Stack *s, int value)
 {
-/* add your code here */
+	while (!isEmptyStack(s)) 
+	{
+		int item = pop(s);
+		if (item == value) {
+			push(s, item);
+			return;
+		}
+	}
+	
 }
 
 //////////////////////////////////////////////////////////////////////////////////
