@@ -1,0 +1,1 @@
+The resulting stack after removing values until the given value: 4 5 6 7
