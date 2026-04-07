@@ -6,6 +6,12 @@
 /test
 /Data-Structures/Linked_List/Q*_A_LL
 /Data-Structures/Stack_and_Queue/Q*_C_SQ
+/Data-Structures/Stack_and_Queue/Q*_C_SQ_*
+/Data-Structures/Stack_and_Queue/q*_review
+/Data-Structures/Stack_and_Queue/q*_asan
+/Data-Structures/Stack_and_Queue/q*_manual_clean
 /Data-Structures/Binary_Tree/Q*_E_BT
 /Data-Structures/Binary_Search_Tree/Q*_F_BST
+/Data-Structures/test
+/Q*_C_SQ.plist
 /tests/*/output/
