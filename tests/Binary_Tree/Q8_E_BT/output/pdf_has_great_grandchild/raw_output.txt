@@ -1,0 +1,7 @@
+1: Create a binary tree.
+2: Find the great grandchildren of the binary tree.
+0: Quit;
+Please input your choice(1/2/0): Input an integer that you want to add to the binary tree. Any Alpha value will be treated as NULL.
+Enter an integer value for the root: Enter an integer value for the Left child of 50: Enter an integer value for the Right child of 50: Enter an integer value for the Left child of 30: Enter an integer value for the Right child of 30: Enter an integer value for the Left child of 25: Enter an integer value for the Right child of 25: Enter an integer value for the Left child of 65: Enter an integer value for the Right child of 65: Enter an integer value for the Left child of 20: Enter an integer value for the Right child of 20: Enter an integer value for the Left child of 60: Enter an integer value for the Right child of 60: Enter an integer value for the Left child of 10: Enter an integer value for the Right child of 10: Enter an integer value for the Left child of 75: Enter an integer value for the Right child of 75: Enter an integer value for the Left child of 15: Enter an integer value for the Right child of 15: The resulting binary tree is: 25 30 20 65 50 10 60 75 15 
+Please input your choice(1/2/0): 
+The values stored in all nodes of the tree that has at least one great-grandchild are: Please input your choice(1/2/0): 

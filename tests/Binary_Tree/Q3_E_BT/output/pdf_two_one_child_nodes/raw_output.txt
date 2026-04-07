@@ -1,0 +1,7 @@
+1: Create a binary tree.
+2: Count the number of nodes that have exactly one child node.
+0: Quit;
+Please input your choice(1/2/0): Input an integer that you want to add to the binary tree. Any Alpha value will be treated as NULL.
+Enter an integer value for the root: Enter an integer value for the Left child of 50: Enter an integer value for the Right child of 50: Enter an integer value for the Left child of 20: Enter an integer value for the Right child of 20: Enter an integer value for the Left child of 10: Enter an integer value for the Right child of 10: Enter an integer value for the Left child of 30: Enter an integer value for the Right child of 30: Enter an integer value for the Left child of 55: Enter an integer value for the Right child of 55: Enter an integer value for the Left child of 60: Enter an integer value for the Right child of 60: Enter an integer value for the Left child of 80: Enter an integer value for the Right child of 80: The resulting binary tree is: 10 20 55 30 50 60 80 
+Please input your choice(1/2/0): The number of nodes that have exactly one child node is: 1.
+Please input your choice(1/2/0): 

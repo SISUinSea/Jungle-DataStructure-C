@@ -1,0 +1,8 @@
+1: Insert an integer to the linked list:
+2: Move all odd integers to the back of the linked list:
+0: Quit:
+Please input your choice(1/2/0): Input an integer that you want to add to the linked list: The resulting linked list is: 2 
+Please input your choice(1/2/0): Input an integer that you want to add to the linked list: The resulting linked list is: 2 4 
+Please input your choice(1/2/0): Input an integer that you want to add to the linked list: The resulting linked list is: 2 4 6 
+Please input your choice(1/2/0): The resulting linked list after moving odd integers to the back of the linked list is: 2 4 6 
+Please input your choice(1/2/0): 

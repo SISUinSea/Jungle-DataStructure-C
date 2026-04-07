@@ -1,0 +1,5 @@
+1: Enter a string:
+2: Check whether expressions comprised of the characters ()[]{} is balanced:
+0: Quit:
+Please input your choice(1/2/0): Enter expressions without spaces to check whether it is balanced or not: Please input your choice(1/2/0): not balanced!
+Please input your choice(1/2/0): 

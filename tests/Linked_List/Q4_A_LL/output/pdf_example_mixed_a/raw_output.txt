@@ -1,0 +1,11 @@
+1: Insert an integer to the linked list:
+2: Move all even integers to the back of the linked list:
+0: Quit:
+Please input your choice(1/2/0): Input an integer that you want to add to the linked list: The resulting linked list is: 2 
+Please input your choice(1/2/0): Input an integer that you want to add to the linked list: The resulting linked list is: 2 3 
+Please input your choice(1/2/0): Input an integer that you want to add to the linked list: The resulting linked list is: 2 3 4 
+Please input your choice(1/2/0): Input an integer that you want to add to the linked list: The resulting linked list is: 2 3 4 7 
+Please input your choice(1/2/0): Input an integer that you want to add to the linked list: The resulting linked list is: 2 3 4 7 15 
+Please input your choice(1/2/0): Input an integer that you want to add to the linked list: The resulting linked list is: 2 3 4 7 15 18 
+Please input your choice(1/2/0): The resulting linked list after moving even integers to the back of the linked list is: 3 7 15 2 4 18 
+Please input your choice(1/2/0): 

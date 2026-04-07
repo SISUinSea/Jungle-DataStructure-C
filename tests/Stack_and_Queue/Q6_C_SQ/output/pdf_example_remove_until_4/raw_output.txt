@@ -1,0 +1,12 @@
+1: Insert an integer into the stack:
+3: Remove values until the given value;
+0: Quit:
+Please input your choice(1/2/0): Input an integer that you want to insert into the stack: The resulting stack is: 7 
+Please input your choice(1/2/0): Input an integer that you want to insert into the stack: The resulting stack is: 6 7 
+Please input your choice(1/2/0): Input an integer that you want to insert into the stack: The resulting stack is: 5 6 7 
+Please input your choice(1/2/0): Input an integer that you want to insert into the stack: The resulting stack is: 4 5 6 7 
+Please input your choice(1/2/0): Input an integer that you want to insert into the stack: The resulting stack is: 3 4 5 6 7 
+Please input your choice(1/2/0): Input an integer that you want to insert into the stack: The resulting stack is: 2 3 4 5 6 7 
+Please input your choice(1/2/0): Input an integer that you want to insert into the stack: The resulting stack is: 1 2 3 4 5 6 7 
+Please input your choice(1/2/0): Enter an integer value in stack to remove values until that value: The resulting stack after removing values until the given value: 4 5 6 7 
+Please input your choice(1/2/0): 

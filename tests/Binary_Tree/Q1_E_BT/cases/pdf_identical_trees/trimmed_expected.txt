@@ -1,0 +1,3 @@
+The resulting tree1 is: 1 3 2 5 4 7 8
+The resulting tree2 is: 1 3 2 5 4 7 8
+Both trees are structurally identical.

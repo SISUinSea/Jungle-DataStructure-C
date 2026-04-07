@@ -1,0 +1,18 @@
+1: Insert an integer to the linked list 1:
+2: Insert an integer to the linked list 2:
+3: Create the alternate merged linked list:
+0: Quit:
+Please input your choice(1/2/3/0): Input an integer that you want to add to the linked list 1: Linked list 1: 1 
+Please input your choice(1/2/3/0): Input an integer that you want to add to the linked list 1: Linked list 1: 1 5 
+Please input your choice(1/2/3/0): Input an integer that you want to add to the linked list 1: Linked list 1: 1 5 7 
+Please input your choice(1/2/3/0): Input an integer that you want to add to the linked list 1: Linked list 1: 1 5 7 3 
+Please input your choice(1/2/3/0): Input an integer that you want to add to the linked list 1: Linked list 1: 1 5 7 3 9 
+Please input your choice(1/2/3/0): Input an integer that you want to add to the linked list 1: Linked list 1: 1 5 7 3 9 11 
+Please input your choice(1/2/3/0): Input an integer that you want to add to the linked list 2: Linked list 2: 6 
+Please input your choice(1/2/3/0): Input an integer that you want to add to the linked list 2: Linked list 2: 6 10 
+Please input your choice(1/2/3/0): Input an integer that you want to add to the linked list 2: Linked list 2: 6 10 2 
+Please input your choice(1/2/3/0): Input an integer that you want to add to the linked list 2: Linked list 2: 6 10 2 4 
+Please input your choice(1/2/3/0): The resulting linked lists after merging the given linked list are:
+The resulting linked list 1: 1 6 5 10 7 2 3 4 9 11 
+The resulting linked list 2: Empty
+Please input your choice(1/2/3/0): 

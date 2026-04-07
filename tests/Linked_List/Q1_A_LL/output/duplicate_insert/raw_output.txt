@@ -1,0 +1,13 @@
+1: Insert an integer to the sorted linked list:
+2: Print the index of the most recent input value:
+3: Print sorted linked list:
+0: Quit:
+Please input your choice(1/2/3/0): Input an integer that you want to add to the linked list: The resulting linked list is: 10 
+
+Please input your choice(1/2/3/0): Input an integer that you want to add to the linked list: The resulting linked list is: 10 
+
+Please input your choice(1/2/3/0): The value 10 was added at index -1
+
+Please input your choice(1/2/3/0): The resulting sorted linked list is: 10 
+
+Please input your choice(1/2/3/0): 

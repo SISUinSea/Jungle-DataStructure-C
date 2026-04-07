@@ -1,0 +1,11 @@
+1: Insert an integer into the linked list:
+2: Create the queue from the linked list:
+3: Remove odd numbers from the queue:
+0: Quit:
+Please input your choice(1/2/3/0): Input an integer that you want to insert into the List: The resulting linked list is: 1 
+Please input your choice(1/2/3/0): Input an integer that you want to insert into the List: The resulting linked list is: 1 2 
+Please input your choice(1/2/3/0): Input an integer that you want to insert into the List: The resulting linked list is: 1 2 3 
+Please input your choice(1/2/3/0): Input an integer that you want to insert into the List: The resulting linked list is: 1 2 3 4 
+Please input your choice(1/2/3/0): Input an integer that you want to insert into the List: The resulting linked list is: 1 2 3 4 5 
+Please input your choice(1/2/3/0): The resulting queue is: 1 2 3 4 5 
+Please input your choice(1/2/3/0): 

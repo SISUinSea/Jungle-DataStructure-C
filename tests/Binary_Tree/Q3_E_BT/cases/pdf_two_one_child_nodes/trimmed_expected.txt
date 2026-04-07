@@ -1,0 +1,2 @@
+The resulting binary tree is: 10 20 55 30 50 60 80
+The number of nodes that have exactly one child node is: 2.

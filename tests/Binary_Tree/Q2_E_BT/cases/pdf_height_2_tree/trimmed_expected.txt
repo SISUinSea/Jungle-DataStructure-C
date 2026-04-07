@@ -1,0 +1,2 @@
+The resulting binary tree is: 1 2 3 4 5 6 7
+The maximum height of the binary tree is: 2

@@ -10,7 +10,15 @@ fi
 repo_root="$(cd -- "$(dirname "$0")/.." && pwd)"
 problem_name="$1"
 selected_case="${2:-}"
-problem_dir="$repo_root/tests/$problem_name"
+
+source_file="$(find "$repo_root/Data-Structures" -name "$problem_name.c" -print -quit)"
+if [[ -z "$source_file" ]]; then
+    echo "ERROR: source file not found for problem: $problem_name" >&2
+    exit 2
+fi
+
+topic_name="$(basename "$(dirname "$source_file")")"
+problem_dir="$repo_root/tests/$topic_name/$problem_name"
 cases_dir="$problem_dir/cases"
 extractor="$problem_dir/extract.py"
 
@@ -21,12 +29,6 @@ fi
 
 if [[ ! -d "$cases_dir" ]]; then
     echo "ERROR: cases directory not found: $cases_dir" >&2
-    exit 2
-fi
-
-source_file="$(find "$repo_root/Data-Structures" -name "$problem_name.c" -print -quit)"
-if [[ -z "$source_file" ]]; then
-    echo "ERROR: source file not found for problem: $problem_name" >&2
     exit 2
 fi
 

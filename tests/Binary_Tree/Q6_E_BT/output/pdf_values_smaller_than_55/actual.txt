@@ -1,0 +1,2 @@
+The resulting binary tree is: 25 30 65 50 10 60 75
+The values smaller than 55 are:

@@ -1,0 +1,13 @@
+1: Insert an integer to the linked list:
+2: Split the linked list into two linked lists, frontList and backList:
+0: Quit:
+Please input your choice(1/2/0): Input an integer that you want to add to the linked list: The resulting linked list is: 2 
+Please input your choice(1/2/0): Input an integer that you want to add to the linked list: The resulting linked list is: 2 3 
+Please input your choice(1/2/0): Input an integer that you want to add to the linked list: The resulting linked list is: 2 3 5 
+Please input your choice(1/2/0): Input an integer that you want to add to the linked list: The resulting linked list is: 2 3 5 6 
+Please input your choice(1/2/0): Input an integer that you want to add to the linked list: The resulting linked list is: 2 3 5 6 7 
+Please input your choice(1/2/0): The resulting linked lists after splitting the given linked list are:
+Front linked list: 2 3 5 
+Back linked list: 6 7 
+
+Please input your choice(1/2/0): 

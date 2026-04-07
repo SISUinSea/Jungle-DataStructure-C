@@ -1,0 +1,10 @@
+1: Insert an integer to the linked list:
+2: Move the largest stored value to the front of the list:
+0: Quit:
+Please input your choice(1/2/0): Input an integer that you want to add to the linked list: The resulting linked list is: 30 
+Please input your choice(1/2/0): Input an integer that you want to add to the linked list: The resulting linked list is: 30 20 
+Please input your choice(1/2/0): Input an integer that you want to add to the linked list: The resulting linked list is: 30 20 40 
+Please input your choice(1/2/0): Input an integer that you want to add to the linked list: The resulting linked list is: 30 20 40 70 
+Please input your choice(1/2/0): Input an integer that you want to add to the linked list: The resulting linked list is: 30 20 40 70 50 
+Please input your choice(1/2/0): The resulting linked list after moving largest stored value to the front of the list is: 70 30 20 40 50 
+Please input your choice(1/2/0): 

@@ -16,7 +16,7 @@
 현재 구조는 다음과 같다.
 
 - 공통 러너: `/Users/sisu/Projects/jungle/data_structures_docker/scripts/run_case.sh`
-- 문제별 데이터: `/Users/sisu/Projects/jungle/data_structures_docker/tests/Q1_A_LL/`
+- 문제별 데이터: `/Users/sisu/Projects/jungle/data_structures_docker/tests/Linked_List/Q1_A_LL/`
 - 입력 파일: `input.txt`
 - 기대 출력 파일: `trimmed_expected.txt`
 - 출력 정리기: `extract.py`
@@ -36,28 +36,29 @@
 
 ```text
 tests/
-  Q1_A_LL/
-    extract.py
-    cases/
-      basic_insert/
-        input.txt
-        trimmed_expected.txt
-      duplicate_insert/
-        input.txt
-        trimmed_expected.txt
-      empty_then_print/
-        input.txt
-        trimmed_expected.txt
-    output/
-      basic_insert/
-        raw_output.txt
-        actual.txt
-      duplicate_insert/
-        raw_output.txt
-        actual.txt
-      empty_then_print/
-        raw_output.txt
-        actual.txt
+  Linked_List/
+    Q1_A_LL/
+      extract.py
+      cases/
+        basic_insert/
+          input.txt
+          trimmed_expected.txt
+        duplicate_insert/
+          input.txt
+          trimmed_expected.txt
+        empty_then_print/
+          input.txt
+          trimmed_expected.txt
+      output/
+        basic_insert/
+          raw_output.txt
+          actual.txt
+        duplicate_insert/
+          raw_output.txt
+          actual.txt
+        empty_then_print/
+          raw_output.txt
+          actual.txt
 ```
 
 이 구조의 장점:
@@ -74,13 +75,13 @@ tests/
 
 현재:
 
-- `tests/Q1_A_LL/input.txt`
-- `tests/Q1_A_LL/trimmed_expected.txt`
+- `tests/Linked_List/Q1_A_LL/input.txt`
+- `tests/Linked_List/Q1_A_LL/trimmed_expected.txt`
 
 변경 후:
 
-- `tests/Q1_A_LL/cases/*/input.txt`
-- `tests/Q1_A_LL/cases/*/trimmed_expected.txt`
+- `tests/Linked_List/Q1_A_LL/cases/*/input.txt`
+- `tests/Linked_List/Q1_A_LL/cases/*/trimmed_expected.txt`
 
 즉, `run_case.sh Q1_A_LL`를 실행하면 `cases/` 아래 모든 케이스를 순회해야 한다.
 
@@ -156,8 +157,8 @@ Summary: 2 passed, 1 failed
 
 ### Phase 1. 구조 전환
 
-- `tests/Q1_A_LL/input.txt`를 `tests/Q1_A_LL/cases/basic_insert/input.txt`로 이동
-- `tests/Q1_A_LL/trimmed_expected.txt`를 `tests/Q1_A_LL/cases/basic_insert/trimmed_expected.txt`로 이동
+- `tests/Linked_List/Q1_A_LL/input.txt`를 `tests/Linked_List/Q1_A_LL/cases/basic_insert/input.txt`로 이동
+- `tests/Linked_List/Q1_A_LL/trimmed_expected.txt`를 `tests/Linked_List/Q1_A_LL/cases/basic_insert/trimmed_expected.txt`로 이동
 - `extract.py`는 그대로 유지
 
 ### Phase 2. 러너 일반화
@@ -208,7 +209,7 @@ Summary: 2 passed, 1 failed
 
 - `./scripts/run_case.sh Q1_A_LL` 실행 시 여러 케이스를 한 번에 돈다.
 - 각 케이스마다 `PASS` 또는 `FAIL`이 출력된다.
-- `tests/Q1_A_LL/output/<case_name>/` 아래에 결과 파일이 남는다.
+- `tests/Linked_List/Q1_A_LL/output/<case_name>/` 아래에 결과 파일이 남는다.
 - 하나의 케이스만 실패해도 전체 종료 코드는 실패가 된다.
 - 새 케이스 추가 시 필요한 작업이 `cases/<name>/input.txt`, `trimmed_expected.txt` 추가 정도로 단순하다.
 

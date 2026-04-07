@@ -1,0 +1,2 @@
+The resulting binary tree is: 25 30 20 65 50 10 60 75 15
+The values stored in all nodes of the tree that has at least one great-grandchild are:

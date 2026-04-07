@@ -1,0 +1,7 @@
+1: Create a binary tree.
+2: Find the sum of all odd numbers in the binary tree.
+0: Quit;
+Please input your choice(1/2/0): Input an integer that you want to add to the binary tree. Any Alpha value will be treated as NULL.
+Enter an integer value for the root: Enter an integer value for the Left child of 50: Enter an integer value for the Right child of 50: Enter an integer value for the Left child of 40: Enter an integer value for the Right child of 40: Enter an integer value for the Left child of 11: Enter an integer value for the Right child of 11: Enter an integer value for the Left child of 35: Enter an integer value for the Right child of 35: Enter an integer value for the Left child of 60: Enter an integer value for the Right child of 60: Enter an integer value for the Left child of 80: Enter an integer value for the Right child of 80: Enter an integer value for the Left child of 85: Enter an integer value for the Right child of 85: The resulting binary tree is: 11 40 35 50 80 60 85 
+Please input your choice(1/2/0): The sum of all odd numbers in the binary tree is: 1.
+Please input your choice(1/2/0): 
