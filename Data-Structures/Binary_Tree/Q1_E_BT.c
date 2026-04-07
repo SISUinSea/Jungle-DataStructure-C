@@ -116,7 +116,27 @@ int main()
 int identical(BTNode *tree1, BTNode *tree2)
 
 {
-   /* add your code here */
+    int result = 1;
+    // 둘 중 하나만 Null 인 경우 0을 반환하고 종료
+    if ((tree1 == NULL && tree2 != NULL) || (tree1 != NULL && tree2 == NULL)) {
+        return 0;
+    }
+    // 둘 다 NULL -> 1을 반환하고 종료
+    if (tree1 == NULL && tree2 == NULL) {
+        return 1;
+    }
+    // Node 자기 자신을 비교. 다르다면 0을 반환하고 종료
+    if (tree1->item != tree2->item) {
+        return 0;
+    }
+
+    // left subtree를 비교 (recursive call)
+    result = result & identical(tree1->left, tree2->left);
+    // right subtree를 비교(recursive call)
+    result = result & identical(tree1->right, tree2->right);
+
+    return result;
+
 }
 
 /////////////////////////////////////////////////////////////////////////////////

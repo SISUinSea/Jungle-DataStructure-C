@@ -8,5 +8,5 @@ Enter an integer value for the root: Enter an integer value for the Left child o
 Please input your choice(1/2/3/0): Creating tree2:
 Input an integer that you want to add to the binary tree. Any Alpha value will be treated as NULL.
 Enter an integer value for the root: Enter an integer value for the Left child of 5: Enter an integer value for the Right child of 5: Enter an integer value for the Left child of 3: Enter an integer value for the Right child of 3: Enter an integer value for the Left child of 1: Enter an integer value for the Right child of 1: Enter an integer value for the Left child of 2: Enter an integer value for the Right child of 2: Enter an integer value for the Left child of 7: Enter an integer value for the Right child of 7: Enter an integer value for the Left child of 4: Enter an integer value for the Right child of 4: Enter an integer value for the Left child of 8: Enter an integer value for the Right child of 8: The resulting tree2 is: 1 3 2 5 4 7 8 
-Please input your choice(1/2/3/0): Both trees are different.
+Please input your choice(1/2/3/0): Both trees are structurally identical.
 Please input your choice(1/2/3/0): 
